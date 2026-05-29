@@ -1,0 +1,10 @@
+id: "fly_horse_skeleton"
+type: HORSE
+race: "飞行尸骸种"
+desc: ""
+name: "&f${player} 的马"
+
+options:
+  speed:
+    run: 1.2
+    fly: 1.2

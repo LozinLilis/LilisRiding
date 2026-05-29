@@ -1,0 +1,11 @@
+name: LilisRiding
+version: '${project.version}'
+main: org.lozin.lilisriding.Main
+prefix: 坐骑系统
+authors: [ LozinLilis ]
+depend: [ ProtocolLib, LilisLib ]
+commands:
+  fly_horse:
+    aliases: [ fh, lir ]
+
+
