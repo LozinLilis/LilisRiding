@@ -11,7 +11,9 @@
 ## ✨ 特性
 
 - **飞行坐骑系统** —— 召唤普通马 / 骷髅马作为坐骑，支持骑乘后切换飞行模式
-- **真实物理模拟** —— 基于双曲正切曲线 \( v(t) = v_{\max} \cdot \tanh\left(\frac{t}{\tau} + \operatorname{arctanh}\frac{v_0}{v_{\max}}\right) \) 的飞行速度模型，符合力学直觉
+- **真实物理模拟** ——
+  基于双曲正切曲线 $v(t) = v_{\max} \cdot \tanh\left(\frac{t}{\tau} + \operatorname{arctanh}\frac{v_0}{v_{\max}}\right)$
+  的飞行速度模型，符合力学直觉
 - **交互式 GUI 面板** —— 可视化管理界面，一键召唤、改名、召回
 - **粒子特效系统** —— 飞行时生成拖尾光环粒子，支持动态扩散半径与连续渲染
 - **智能碰撞保护** —— 俯冲角度 ≥60° 且前方存在实体方块时自动激活无敌状态
@@ -24,11 +26,11 @@
 
 ## 📦 依赖
 
-| 依赖 | 版本 | 说明 |
-|------|------|------|
-| [Spigot / Paper](https://www.spigotmc.org/) | 1.12.2 | 服务端核心 |
-| [ProtocolLib](https://github.com/dmulloy2/ProtocolLib) | 5.1.0+ | 协议监听，拦截载具操控数据包 |
-| [LilisLib](https://github.com/LozinLilis/LilisLib) | 0.0.1 | 自开发工具库（YAML、Item、NBT） |
+| 依赖                                                     | 版本     | 说明                    |
+|--------------------------------------------------------|--------|-----------------------|
+| [Spigot / Paper](https://www.spigotmc.org/)            | 1.12.2 | 服务端核心                 |
+| [ProtocolLib](https://github.com/dmulloy2/ProtocolLib) | 5.1.0+ | 协议监听，拦截载具操控数据包        |
+| [LilisLib](https://github.com/LozinLilis/LilisLib)     | 0.0.1  | 自开发工具库（YAML、Item、NBT） |
 
 ---
 
@@ -44,14 +46,14 @@
 
 所有命令统一入口为 `/fly_horse`（别名 `fh`、`lir`），仅 **OP** 可执行。
 
-| 命令 | 说明 |
-|------|------|
-| `/fh summon <类型>` | 召唤坐骑（`horse` / `skeleton_horse`） |
-| `/fh summon <类型> <玩家>` | 为指定玩家召唤坐骑 |
-| `/fh rename <名称>` | 重命名当前坐骑 |
-| `/fh vanish` | 召回（清除）坐骑 |
-| `/fh ui` | 打开坐骑管理 GUI |
-| `/fh reload` | 重载配置文件并清理所有坐骑实体 |
+| 命令                     | 说明                               |
+|------------------------|----------------------------------|
+| `/fh summon <类型>`      | 召唤坐骑（`horse` / `skeleton_horse`） |
+| `/fh summon <类型> <玩家>` | 为指定玩家召唤坐骑                        |
+| `/fh rename <名称>`      | 重命名当前坐骑                          |
+| `/fh vanish`           | 召回（清除）坐骑                         |
+| `/fh ui`               | 打开坐骑管理 GUI                       |
+| `/fh reload`           | 重载配置文件并清理所有坐骑实体                  |
 
 ### GUI 操作
 
